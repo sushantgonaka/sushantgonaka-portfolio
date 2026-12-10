@@ -58,7 +58,7 @@ export const PORTFOLIO_CONFIG = {
         reelId: "reel-aksh-1"
       },
       {
-        image: "./assets/reels/shoot-2-DavSHQHKMoN.jpg",
+        image: "./assets/reels/shoot-2-davshqhkmon.jpg",
         label: "Official Brand Shoot + Edit · Kapiva",
         reelId: "shoot-kapiva"
       },
@@ -73,7 +73,7 @@ export const PORTFOLIO_CONFIG = {
         scrollTo: "#craft"
       },
       {
-        image: "./assets/reels/sakemuraa-1-CgHz18TDexP.jpg",
+        image: "./assets/reels/sakemuraa-1-cghz18tdexp.jpg",
         label: "Anime Velocity & Beat-Sync · @sakemuraa",
         reelId: "sakemuraa-anya"
       }
@@ -144,7 +144,7 @@ export const PORTFOLIO_CONFIG = {
       retentionBadge: "Brand Sponsored",
       roles: ["On-Set Shooting", "Product Framing", "After Effects"],
       tools: ["Camera Shooting", "Adobe After Effects"],
-      thumbnail: "./assets/reels/shoot-2-DavSHQHKMoN.jpg",
+      thumbnail: "./assets/reels/shoot-2-davshqhkmon.jpg",
       hookNote:
         "Official brand-sponsored reel for Kapiva shot with clean tabletop product lighting and creator framing, then edited with benefit callouts and warm rim highlights.",
       pacingNote:
@@ -177,7 +177,7 @@ export const PORTFOLIO_CONFIG = {
     {
       id: "reel-thatredride",
       title: "Daylight Group Ride: Motorcycle POV",
-      client: "Client: Shantanu Gonaka (@thatredride)",
+      client: "Client: @thatredride",
       category: "motorcycle",
       categoryLabel: "POV Pacing & Rhythm",
       featured: true,
@@ -207,7 +207,7 @@ export const PORTFOLIO_CONFIG = {
       retentionBadge: "282 Likes",
       roles: ["Velocity / Time Remap", "Beat-Sync Cut", "After Effects"],
       tools: ["Adobe After Effects"],
-      thumbnail: "./assets/reels/sakemuraa-1-CgHz18TDexP.jpg",
+      thumbnail: "./assets/reels/sakemuraa-1-cghz18tdexp.jpg",
       hookNote:
         "Personal After Effects edit cut to 'One Kiss X I Was Never There', showcasing smooth graph-editor velocity curves and crisp frame transitions.",
       pacingNote:
@@ -219,7 +219,7 @@ export const PORTFOLIO_CONFIG = {
     {
       id: "reel-post-feature",
       title: "Night Street Ride: Low-Light POV",
-      client: "Client: Shantanu Gonaka",
+      client: "Creator Edit: @sushantgonakaa",
       category: "motorcycle",
       categoryLabel: "Night POV & Contrast",
       featured: true,
@@ -240,7 +240,7 @@ export const PORTFOLIO_CONFIG = {
     {
       id: "shoot-boots",
       title: "Know Your Ride #03: Eego Italy Riding Boots",
-      client: "Shot & Edited · Aksh Yadav's Know Your Ride Series (@akshyadavvv)",
+      client: "Shot & Edited · Know Your Ride Series (@akshyadavvv)",
       category: "shoot",
       categoryLabel: "Know Your Ride Series · Shoot + Edit",
       featured: false,
@@ -249,12 +249,12 @@ export const PORTFOLIO_CONFIG = {
       retentionBadge: "1,320 Likes",
       roles: ["On-Set Shooting", "Comparison Edit", "After Effects"],
       tools: ["Camera Shooting", "Adobe After Effects"],
-      thumbnail: "./assets/reels/shoot-3-DZ42tNKK9A0.jpg",
+      thumbnail: "./assets/reels/shoot-3-dz42tnkk9a0.jpg",
       hookNote:
-        "Recorded and edited for Aksh Yadav's Know Your Ride series, opening outdoors with a direct 'Stop Using Sneakers' pattern-break hook.",
+        "Recorded and edited for @akshyadavvv's Know Your Ride series, opening outdoors with a direct 'Stop Using Sneakers' pattern-break hook.",
       pacingNote:
         "Split comparison framing (Regular Sneakers vs. Riding Boots) with crisp spec badges.",
-      result: "Published in Aksh Yadav's Know Your Ride series (@akshyadavvv).",
+      result: "Published in @akshyadavvv's Know Your Ride series.",
       videoUrl: "https://www.instagram.com/reel/DZ42tNKK9A0/",
       externalUrl: "https://www.instagram.com/reel/DZ42tNKK9A0/"
     },
@@ -270,7 +270,7 @@ export const PORTFOLIO_CONFIG = {
       retentionBadge: "After Effects",
       roles: ["After Effects Edit", "Speed Curves", "Visual Flow"],
       tools: ["Adobe After Effects"],
-      thumbnail: "./assets/reels/sakemuraa-2-Ch2p6dcPLAy.jpg",
+      thumbnail: "./assets/reels/sakemuraa-2-ch2p6dcplay.jpg",
       hookNote:
         "Edited on @sakemuraa to 'Under The Influence', blending smooth optical-flow ramps with punchy beat transitions.",
       pacingNote:
@@ -282,7 +282,7 @@ export const PORTFOLIO_CONFIG = {
     {
       id: "shoot-aux-lights",
       title: "Know Your Ride #07: Aux Light Filters",
-      client: "Shot & Edited · Aksh Yadav's Know Your Ride Series (@akshyadavvv)",
+      client: "Shot & Edited · Know Your Ride Series (@akshyadavvv)",
       category: "shoot",
       categoryLabel: "Know Your Ride Series · Shoot + Edit",
       featured: false,
@@ -291,19 +291,19 @@ export const PORTFOLIO_CONFIG = {
       retentionBadge: "Series Episode",
       roles: ["On-Set Shooting", "Short-Form Edit", "Graphic Callouts"],
       tools: ["Camera Shooting", "Adobe After Effects"],
-      thumbnail: "./assets/reels/shoot-1-DfIQetOt4gO.jpg",
+      thumbnail: "./assets/reels/shoot-1-dfiqetot4go.jpg",
       hookNote:
-        "Recorded on location for Aksh Yadav's Know Your Ride series, framing bike auxiliary light filters clearly before cutting a bold hook around city vs. highway visibility.",
+        "Recorded on location for @akshyadavvv's Know Your Ride series, framing bike auxiliary light filters clearly before cutting a bold hook around city vs. highway visibility.",
       pacingNote:
         "Combines practical on-bike A-roll shooting with Black / Amber / Clear comparison overlays.",
-      result: "Published in Aksh Yadav's Know Your Ride series (@akshyadavvv).",
+      result: "Published in @akshyadavvv's Know Your Ride series.",
       videoUrl: "https://www.instagram.com/reel/DfIQetOt4gO/",
       externalUrl: "https://www.instagram.com/reel/DfIQetOt4gO/"
     },
     {
       id: "shoot-liquimoly",
       title: "Know Your Ride #01: Liqui Moly 4T Additive",
-      client: "Shot & Edited · Aksh Yadav's Know Your Ride Series (@akshyadavvv)",
+      client: "Shot & Edited · Know Your Ride Series (@akshyadavvv)",
       category: "shoot",
       categoryLabel: "Know Your Ride Series · Shoot + Edit",
       featured: false,
@@ -312,12 +312,12 @@ export const PORTFOLIO_CONFIG = {
       retentionBadge: "2,165 Likes",
       roles: ["On-Set Shooting", "Product Demo Cut", "After Effects"],
       tools: ["Camera Shooting", "Adobe After Effects"],
-      thumbnail: "./assets/reels/shoot-4-DZao94PohzH.jpg",
+      thumbnail: "./assets/reels/shoot-4-dzao94pohzh.jpg",
       hookNote:
-        "Recorded at a fuel station on location for Aksh Yadav's Know Your Ride series with the Royal Enfield Himalayan, framing both creator delivery and bottle close-ups.",
+        "Recorded at a fuel station on location for @akshyadavvv's Know Your Ride series with the Royal Enfield Himalayan, framing both creator delivery and bottle close-ups.",
       pacingNote:
         "Step-by-step 'How to Use' visual breakdown and benefit checklist keeping viewer retention high.",
-      result: "Published in Aksh Yadav's Know Your Ride series (@akshyadavvv).",
+      result: "Published in @akshyadavvv's Know Your Ride series.",
       videoUrl: "https://www.instagram.com/reel/DZao94PohzH/",
       externalUrl: "https://www.instagram.com/reel/DZao94PohzH/"
     }
@@ -395,15 +395,15 @@ export const PORTFOLIO_CONFIG = {
   experience: [
     {
       period: "Official Brand-Sponsored Reels & Shoots",
-      role: "Brand Collaborations & Aksh Yadav's Know Your Ride Series",
-      company: "Aksh Yadav (@akshyadavvv)",
+      role: "Brand Collaborations & Know Your Ride Series",
+      company: "@akshyadavvv",
       summary:
-        "Shot and edited official brand-sponsored reels for OnePlus, Jawa / Yezdi, and Kapiva (plus edited Minus One Denim), alongside multiple episodes of Aksh Yadav's Know Your Ride series."
+        "Shot and edited official brand-sponsored reels for OnePlus, Jawa / Yezdi, and Kapiva (plus edited Minus One Denim), alongside multiple episodes of @akshyadavvv's Know Your Ride series."
     },
     {
       period: "Motorcycle & POV Reels",
       role: "First-Person POV & Riding Story Edits",
-      company: "Shantanu Gonaka (@thatredride)",
+      company: "@thatredride · @sushantgonakaa",
       summary:
         "Edited motorcycle POV rides and night street reels focused on speed perception, D-Log M color recovery, exhaust/audio timing, and motion flow."
     },
