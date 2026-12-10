@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sushant Gonaka | Video Editor &amp; Content Shooter</title>
+  <meta
+    name="description"
+    content="Portfolio of Sushant Gonaka, a short-form video editor and content shooter specializing in Adobe After Effects, 9:16 Reels, 16:9 multi-format content, motorcycle POV, and product reels."
+  />
+  <meta property="og:title" content="Sushant Gonaka | Video Editor &amp; Content Shooter" />
+  <meta
+    property="og:description"
+    content="9:16 short-form video editing, on-set content shooting, and After Effects motion craft. Available for full-time roles and projects."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sushantgonaka.netlify.app/" />
+  <meta property="og:image" content="https://sushantgonaka.netlify.app/assets/profile/sushant-bike.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sushant Gonaka | Video Editor &amp; Content Shooter" />
+  <meta name="twitter:image" content="https://sushantgonaka.netlify.app/assets/profile/sushant-bike.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,500&family=Dancing+Script:wght@600;700&family=JetBrains+Mono:wght@400;500;600&family=Rubik:wght@600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <img
+          class="brand-avatar"
+          id="brand-avatar"
+          src="./assets/profile/sushant-face.jpg"
+          alt="Sushant Gonaka"
+          width="38"
+          height="38"
+        />
+        <span class="brand-text">
+          <strong id="brand-name">Sushant Gonaka</strong>
+          <span class="brand-sub">VIDEO EDITOR</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#reels">Reels</a>
+        <a href="#craft">Timeline Craft</a>
+        <a href="#toolkit">Toolkit</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="status-pill">
+          <span class="rec-dot" aria-hidden="true"></span>
+          <span id="availability-pill">Open for Roles</span>
+        </span>
+        <a href="#contact" class="btn btn-primary btn-sm">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-profile-strip">
+            <img
+              class="hero-avatar"
+              src="./assets/profile/sushant-face.jpg"
+              alt="Sushant Gonaka portrait"
+              width="64"
+              height="64"
+            />
+            <div class="hero-identity-lockup">
+              <div class="hero-name-kicker">SUSHANT GONAKA</div>
+              <div class="hero-script-role" id="hero-role">Video Editor &amp; Content Shooter</div>
+              <span class="mono-muted" id="hero-location">Mumbai · Remote &amp; On-Site</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title" id="hero-headline">
+            Visual storytelling built for short-form and beyond.
+          </h1>
+
+          <p class="hero-subtitle" id="hero-subheadline">
+            I'm Sushant Gonaka, a video editor and content shooter with 2 years of experience in Adobe After Effects. My main focus is 9:16 Reels &amp; Shorts, and I also shoot and edit 16:9 YouTube videos, 4:5 social ads, and brand content.
+          </p>
+
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary" id="watch-showreel-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+              Inspect Featured Reel
+            </button>
+            <a href="#reels" class="btn btn-secondary">Browse All Reels</a>
+            <a href="./resume.html" class="btn btn-ghost" id="resume-link">Resume / PDF ↗</a>
+          </div>
+
+          <!-- Impact Metrics Strip -->
+          <div class="metrics-grid" id="metrics-grid" aria-label="Editing impact metrics"></div>
+        </div>
+
+        <!-- Featured 9:16 Showreel Phone Frame (Real Work Photos) -->
+        <div class="hero-showcase">
+          <div class="phone-stage">
+            <div class="phone-glow" aria-hidden="true"></div>
+            <div class="phone-frame" id="hero-phone-frame">
+              <div class="phone-top-hud">
+                <span class="hud-tc" id="hero-slide-counter">WORK 01 / 06</span>
+                <span class="hud-spec">9:16 · CRAFT</span>
+              </div>
+
+              <div class="phone-media-slot" id="hero-media-slot">
+                <img
+                  id="hero-reel-photo"
+                  class="hero-photo-img"
+                  src="./assets/reels/reel-3-aksh.jpg"
+                  alt="Official Brand Reel · OnePlus (@akshyadavvv)"
+                />
+                <div class="hero-photo-caption" id="hero-photo-caption">
+                  Official Brand Reel · OnePlus (@akshyadavvv)
+                </div>
+              </div>
+
+              <div class="phone-controls">
+                <button type="button" class="icon-btn" id="hero-prev-btn" aria-label="Previous work photo">
+                  ← Prev
+                </button>
+                <button type="button" class="icon-btn" id="hero-next-btn" aria-label="Next work photo">
+                  Next →
+                </button>
+              </div>
+              <button type="button" class="btn btn-secondary btn-full btn-sm hero-open-reel-btn" id="hero-expand-btn">
+                Watch Full Reel &amp; Breakdown ↗
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Reels & Short-Form Cuts -->
+    <section class="section" id="reels">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">01 // SELECTED WORKS</span>
+            <h2 class="section-title">Reels, On-Set Shoots &amp; Creator Cuts</h2>
+          </div>
+          <p class="section-desc">
+            Mostly 9:16 vertical Reels &amp; Shorts alongside on-location video shoots. Click any card to watch or check the production and editing breakdown.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="category-filters" role="tablist" aria-label="Filter cuts by category"></div>
+
+        <div class="reels-grid" id="reels-grid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Timeline & Color Grade Breakdown -->
+    <section class="section section-alt" id="craft">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">02 // RETENTION ARCHITECTURE</span>
+            <h2 class="section-title">How I Structure a 45-Second Cut</h2>
+          </div>
+          <p class="section-desc">
+            Hiring teams look for pacing instincts, not just cuts. Click any timeline beat below or drag the grade slider to inspect the finish.
+          </p>
+        </div>
+
+        <div class="craft-grid">
+          <!-- Interactive NLE Timeline Inspector -->
+          <div class="nle-panel">
+            <div class="panel-header">
+              <div class="panel-title-group">
+                <span class="dot-red"></span>
+                <span class="dot-amber"></span>
+                <span class="dot-green"></span>
+                <span class="mono-label">COMP: REEL_MASTER_V4.aep</span>
+              </div>
+            </div>
+
+            <div class="timeline-ruler" id="timeline-segments-bar" role="tablist" aria-label="Timeline beat segments"></div>
+
+            <div class="nle-tracks" id="nle-tracks" aria-label="Multi-track timeline visualization">
+              <div class="track-row" data-track="V3">
+                <span class="track-label">V3 <small>Captions</small></span>
+                <div class="track-lane">
+                  <div class="clip clip-v3" style="left: 0%; width: 22%;">HOOK TEXT</div>
+                  <div class="clip clip-v3" style="left: 24%; width: 32%;">KINETIC SUBS</div>
+                  <div class="clip clip-v3" style="left: 58%; width: 25%;">CALLOUT UI</div>
+                  <div class="clip clip-v3" style="left: 85%; width: 15%;">LOOP CTA</div>
+                </div>
+              </div>
+              <div class="track-row" data-track="V2">
+                <span class="track-label">V2 <small>B-Roll</small></span>
+                <div class="track-lane">
+                  <div class="clip clip-v2" style="left: 4%; width: 18%;">PUNCH-IN</div>
+                  <div class="clip clip-v2" style="left: 26%; width: 20%;">SCREEN REC</div>
+                  <div class="clip clip-v2" style="left: 49%; width: 28%;">SPEED RAMP</div>
+                </div>
+              </div>
+              <div class="track-row" data-track="V1">
+                <span class="track-label">V1 <small>A-Roll</small></span>
+                <div class="track-lane">
+                  <div class="clip clip-v1" style="left: 0%; width: 14%;">A-01</div>
+                  <div class="clip clip-v1" style="left: 15%; width: 16%;">A-02</div>
+                  <div class="clip clip-v1" style="left: 32%; width: 18%;">A-03</div>
+                  <div class="clip clip-v1" style="left: 51%; width: 20%;">A-04</div>
+                  <div class="clip clip-v1" style="left: 72%; width: 28%;">PAYOFF</div>
+                </div>
+              </div>
+              <div class="track-row" data-track="A1">
+                <span class="track-label">A1 <small>SFX</small></span>
+                <div class="track-lane">
+                  <div class="clip clip-a1" style="left: 0%; width: 12%;">RISER</div>
+                  <div class="clip clip-a1" style="left: 23%; width: 14%;">WHOOSH</div>
+                  <div class="clip clip-a1" style="left: 55%; width: 15%;">HIT</div>
+                  <div class="clip clip-a1" style="left: 84%; width: 16%;">LOOP FX</div>
+                </div>
+              </div>
+              <div class="track-row" data-track="A2">
+                <span class="track-label">A2 <small>Music</small></span>
+                <div class="track-lane">
+                  <div class="clip clip-a2" style="left: 0%; width: 100%;">BEAT BED (-18dB DUCKED UNDER VOICE)</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="segment-detail" id="segment-detail"></div>
+          </div>
+
+          <!-- Before / After Raw D-Log M to Final Graded Polish Slider -->
+          <div class="compare-panel">
+            <div class="panel-header">
+              <span class="mono-label">COLOR PASS: DJI D-LOG M vs. REC.709 GRADE</span>
+              <span class="mono-muted" id="compare-percent">50%</span>
+            </div>
+
+            <div class="compare-stage" id="compare-stage">
+              <!-- Base Layer: Actual Graded Frame -->
+              <div class="compare-layer compare-after">
+                <div class="mock-frame">
+                  <img
+                    src="./assets/reels/grade-final-sunset.jpg"
+                    alt="Graded Rec.709 frame from DJI Action 5 Pro sunset ride"
+                    class="compare-photo"
+                  />
+                  <span class="compare-badge badge-after">GRADED REC.709</span>
+                </div>
+              </div>
+
+              <!-- Clipped Top Layer: Actual Raw D-Log M Frame -->
+              <div class="compare-layer compare-before" id="compare-before-layer">
+                <div class="mock-frame">
+                  <img
+                    src="./assets/reels/grade-raw-sunset.jpg"
+                    alt="Raw ungraded DJI Action 5 Pro D-Log M frame"
+                    class="compare-photo"
+                  />
+                  <span class="compare-badge badge-before">RAW D-LOG M</span>
+                </div>
+              </div>
+
+              <div class="compare-divider" id="compare-divider">
+                <div class="compare-handle" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M8 7l-5 5 5 5" />
+                    <path d="M16 7l5 5-5 5" />
+                  </svg>
+                </div>
+              </div>
+
+              <input
+                type="range"
+                min="5"
+                max="95"
+                value="50"
+                class="compare-range"
+                id="compare-range"
+                aria-label="Slide to compare raw DJI D-Log M frame and graded Rec.709 finish"
+              />
+            </div>
+
+            <p class="compare-caption">
+              Drag the slider to compare the original 10-bit DJI Action 5 Pro D-Log M clip against the graded Rec.709 finish from the offroad riding reel.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Toolkit, Editing Focus & Creative Projects -->
+    <section class="section" id="toolkit">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">03 // SOFTWARE &amp; PROJECTS</span>
+            <h2 class="section-title">Tools, Focus &amp; Creative Projects</h2>
+          </div>
+          <p class="section-desc">
+            Two years of personal editing experience in Adobe After Effects across product reviews, motorcycle &amp; POV reels, and anime edits.
+          </p>
+        </div>
+
+        <div class="toolkit-layout">
+          <div class="card-block">
+            <h3 class="block-title">Software &amp; Craft</h3>
+            <div class="tools-grid" id="tools-grid"></div>
+
+            <h3 class="block-title block-title-spaced">Editing Focus</h3>
+            <div class="chip-row" id="focus-chips"></div>
+
+            <h3 class="block-title block-title-spaced">Specs &amp; Availability</h3>
+            <dl class="specs-list" id="specs-list"></dl>
+          </div>
+
+          <div class="card-block">
+            <h3 class="block-title">Creative Projects</h3>
+            <div class="experience-list" id="experience-list"></div>
+
+            <h3 class="block-title block-title-spaced">Behind the Camera &amp; On Location</h3>
+            <div class="profile-gallery">
+              <figure class="profile-shot">
+                <img src="./assets/profile/sushant-bike.jpg" alt="Sushant Gonaka with Royal Enfield" loading="lazy" />
+              </figure>
+              <figure class="profile-shot">
+                <img src="./assets/profile/sushant-helmet-cam.jpg" alt="Sushant Gonaka with helmet action-cam rig" loading="lazy" />
+              </figure>
+              <figure class="profile-shot">
+                <img src="./assets/profile/sushant-night.jpg" alt="Sushant Gonaka night ride shoot" loading="lazy" />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hiring & Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <span class="section-kicker">04 // LET'S WORK TOGETHER</span>
+            <h2 class="section-title">Looking for a video editor or content shooter?</h2>
+            <p class="section-desc">
+              Based in Mumbai. Available for 9:16 short-form editing, 16:9 YouTube &amp; multi-format cuts, or on-location video shoots.
+            </p>
+
+            <div class="contact-actions">
+              <a href="mailto:sushantgonaka@gmail.com" class="btn btn-primary" id="mailto-btn">
+                Email Me
+              </a>
+              <a href="./resume.html" class="btn btn-secondary" id="contact-resume-btn">
+                Resume / PDF ↗
+              </a>
+            </div>
+
+            <div class="social-row" id="social-row"></div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <label for="sender-name">Your Name</label>
+              <input id="sender-name" name="name" type="text" placeholder="Hiring Manager / Creator" required />
+            </div>
+            <div class="form-row">
+              <label for="sender-email">Email</label>
+              <input id="sender-email" name="email" type="email" placeholder="you@company.com" required />
+            </div>
+            <div class="form-row">
+              <label for="project-type">Role / Need</label>
+              <select id="project-type" name="type">
+                <option value="Full-Time Video Editor Role">Full-Time Video Editor Role</option>
+                <option value="Short-Form Reels (9:16)">Short-Form Reels &amp; Shorts (9:16)</option>
+                <option value="Video Shoot + Edit Package">On-Site Video Shoot + Edit</option>
+                <option value="YouTube / Multi-Format Edit (16:9)">YouTube / Long-Form / Other Formats</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="sender-message">Brief or Links</label>
+              <textarea id="sender-message" name="message" rows="3" placeholder="Tell me about the channel, brand, or editing style you're hiring for..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span id="footer-copy">© 2026 Sushant Gonaka | Video Editor &amp; Content Shooter</span>
+    </div>
+  </footer>
+
+  <!-- Theater Breakdown Modal -->
+  <div class="modal-backdrop" id="reel-modal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close video modal">✕</button>
+
+      <div class="modal-grid">
+        <div class="modal-player-col">
+          <div class="modal-phone-shell" id="modal-media-container"></div>
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary btn-full modal-external-btn"
+            id="modal-external-link"
+            hidden
+          >
+            Open on Instagram ↗
+          </a>
+        </div>
+
+        <div class="modal-details-col">
+          <div class="modal-badges" id="modal-badges"></div>
+          <h2 class="modal-title" id="modal-title"></h2>
+          <p class="modal-client" id="modal-client"></p>
+
+          <div class="breakdown-block">
+            <h4>The Hook Strategy</h4>
+            <p id="modal-hook-note"></p>
+          </div>
+
+          <div class="breakdown-block">
+            <h4>Pacing &amp; Cut Breakdown</h4>
+            <p id="modal-pacing-note"></p>
+          </div>
+
+          <div class="breakdown-block">
+            <h4>Measured Result</h4>
+            <p class="result-highlight" id="modal-result"></p>
+          </div>
+
+          <div class="breakdown-meta">
+            <div>
+              <span class="meta-label">Responsibilities</span>
+              <div class="chip-row" id="modal-roles"></div>
+            </div>
+            <div>
+              <span class="meta-label">Tools Used</span>
+              <div class="chip-row" id="modal-tools"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

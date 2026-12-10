@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sushant Gonaka | Video Editor Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,500&family=Dancing+Script:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Rubik:wght@700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg: #e2e0d8;
+      --paper: #eceae3;
+      --ink: #121212;
+      --muted: #4b4a45;
+      --accent: #c9362b;
+      --border: rgba(20, 20, 20, 0.18);
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.52;
+      padding: 2rem 1rem 3rem;
+      overflow-x: clip;
+    }
+
+    .toolbar {
+      max-width: 840px;
+      margin: 0 auto 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.58rem 1.1rem;
+      border-radius: 999px;
+      border: 1.5px solid var(--ink);
+      background: #f5f4ef;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 0.86rem;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--ink);
+      color: #f5f4ef;
+    }
+
+    .sheet {
+      max-width: 840px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1.5px solid var(--ink);
+      border-radius: 14px;
+      padding: 2.5rem;
+      box-shadow: 0 20px 50px rgba(20, 20, 20, 0.08);
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1.6rem;
+      padding-bottom: 1.6rem;
+      border-bottom: 1.5px solid var(--border);
+    }
+
+    .identity {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.4rem;
+    }
+
+    .resume-photo {
+      width: 138px;
+      height: 138px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1.5px solid var(--ink);
+      flex-shrink: 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "Rubik", sans-serif;
+      font-weight: 900;
+      font-size: 2.35rem;
+      line-height: 0.96;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+    }
+
+    .role {
+      margin: -6px 0 0.75rem;
+      font-family: "Dancing Script", cursive;
+      font-size: 1.95rem;
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--accent);
+    }
+
+    .summary {
+      margin: 0;
+      max-width: 56ch;
+      color: var(--ink);
+      font-size: 0.92rem;
+      font-weight: 500;
+      font-style: italic;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.35fr;
+      gap: 2.2rem;
+      margin-top: 1.75rem;
+    }
+
+    h2 {
+      margin: 0 0 0.75rem;
+      font-family: "Rubik", sans-serif;
+      font-weight: 900;
+      font-size: 0.96rem;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .block {
+      margin-bottom: 1.6rem;
+    }
+
+    .contact-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.42rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .contact-list a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .contact-list a:hover {
+      text-decoration: underline;
+    }
+
+    .software-pill {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.75rem 0.85rem;
+      background: #f5f4ef;
+      border: 1.5px solid var(--ink);
+      border-radius: 10px;
+      margin-bottom: 0.65rem;
+    }
+
+    .ae-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      background: var(--ink);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: "Rubik", sans-serif;
+      font-weight: 800;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+    }
+
+    .project {
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project:first-of-type { padding-top: 0; }
+    .project:last-of-type { border-bottom: 0; }
+
+    .project h3 {
+      margin: 0 0 0.25rem;
+      font-family: "Rubik", sans-serif;
+      font-weight: 800;
+      font-size: 0.96rem;
+    }
+
+    .project p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1.1rem;
+    }
+
+    .chip {
+      padding: 0.36rem 0.85rem;
+      border-radius: 999px;
+      border: 1.5px solid var(--ink);
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: transparent;
+      color: var(--ink);
+    }
+
+    .chip.solid {
+      background: var(--ink);
+      color: #f5f4ef;
+    }
+
+    @media (max-width: 680px) {
+      .top, .grid, .identity { flex-direction: column; grid-template-columns: 1fr; }
+      .sheet { padding: 1.4rem; }
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      html {
+        background: var(--bg) !important;
+        padding: 0;
+        margin: 0;
+      }
+
+      body {
+        background: var(--bg) !important;
+        padding: 7mm;
+        margin: 0;
+      }
+
+      .toolbar { display: none !important; }
+
+      .sheet {
+        max-width: 100%;
+        padding: 1.35rem 1.65rem;
+        background: var(--paper) !important;
+        border: 1.5px solid var(--ink) !important;
+        border-radius: 14px;
+        box-shadow: none;
+        break-inside: avoid;
+      }
+
+      .top {
+        padding-bottom: 1rem;
+      }
+
+      .resume-photo {
+        width: 112px;
+        height: 112px;
+      }
+
+      h1 {
+        font-size: 2.05rem;
+      }
+
+      .role {
+        font-size: 1.75rem;
+        margin-bottom: 0.45rem;
+      }
+
+      .summary {
+        font-size: 0.85rem;
+        line-height: 1.45;
+      }
+
+      .grid {
+        margin-top: 1.15rem;
+        gap: 1.6rem;
+      }
+
+      .block {
+        margin-bottom: 1rem;
+      }
+
+      .block:last-child {
+        margin-bottom: 0;
+      }
+
+      h2 {
+        margin-bottom: 0.5rem;
+        font-size: 0.88rem;
+      }
+
+      .contact-list,
+      .block p {
+        font-size: 0.83rem !important;
+      }
+
+      .software-pill {
+        background: #f5f4ef !important;
+        padding: 0.52rem 0.72rem;
+        margin-bottom: 0.45rem;
+      }
+
+      .ae-badge {
+        width: 38px;
+        height: 38px;
+        font-size: 0.85rem;
+      }
+
+      .project {
+        padding: 0.52rem 0;
+      }
+
+      .project h3 {
+        font-size: 0.9rem;
+      }
+
+      .project p {
+        font-size: 0.82rem;
+      }
+
+      .chips {
+        margin-top: 0.65rem;
+        gap: 0.38rem;
+      }
+
+      .chip {
+        padding: 0.28rem 0.7rem;
+        font-size: 0.75rem;
+      }
+
+      .ae-badge,
+      .chip.solid {
+        background: var(--ink) !important;
+        color: #f5f4ef !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a class="btn" href="./index.html">← Back to Portfolio</a>
+    <div style="display:flex;gap:0.6rem;flex-wrap:wrap;">
+      <a class="btn btn-primary" href="./assets/Sushant-Gonaka-Resume.pdf" download="Sushant-Gonaka-Resume.pdf">Download PDF</a>
+      <button type="button" class="btn" onclick="window.print()">Print</button>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <header class="top">
+      <div class="identity">
+        <img class="resume-photo" src="./assets/profile/sushant-face.jpg" alt="Sushant Gonaka" />
+        <div>
+          <h1>Sushant Gonaka</h1>
+          <p class="role">Video Editor &amp; Content Shooter</p>
+          <p class="summary">
+            Creative video editor and on-location content shooter with 2 years of experience in Adobe After Effects.
+            Primary expertise in 9:16 vertical short-form Reels &amp; Shorts, and also available for 16:9 YouTube,
+            4:5 social ads, and multi-format brand content.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section>
+        <div class="block">
+          <h2>Personal Information</h2>
+          <ul class="contact-list">
+            <li>Sushant Gonaka</li>
+            <li>Mumbai · Remote &amp; On-Site</li>
+            <li><a href="mailto:sushantgonaka@gmail.com">sushantgonaka@gmail.com</a></li>
+          </ul>
+        </div>
+
+        <div class="block">
+          <h2>Portfolio Links</h2>
+          <p style="margin:0 0 0.4rem;font-size:0.88rem;color:var(--muted);">
+            <strong>Live Portfolio:</strong> sushantgonaka.netlify.app
+          </p>
+          <p style="margin:0 0 0.4rem;font-size:0.88rem;color:var(--muted);">
+            <strong>Client Shoots &amp; Edits:</strong> @akshyadavvv
+          </p>
+          <p style="margin:0 0 0.4rem;font-size:0.88rem;color:var(--muted);">
+            <strong>Moto POV Edits:</strong> Shantanu Gonaka (@thatredride)
+          </p>
+          <p style="margin:0;font-size:0.88rem;color:var(--muted);">
+            <strong>Anime / VFX Page:</strong> instagram.com/sakemuraa
+          </p>
+        </div>
+
+        <div class="block">
+          <h2>Creative Projects</h2>
+          <article class="project">
+            <h3>Official Brand-Sponsored Reels (@akshyadavvv)</h3>
+            <p>
+              Shot and edited official brand-sponsored reels for OnePlus, Jawa / Yezdi Adventure, and Kapiva Gold Resin,
+              plus edited Minus One City Denim.
+            </p>
+          </article>
+
+          <article class="project">
+            <h3>Know Your Ride Series (Aksh Yadav)</h3>
+            <p>
+              On-location shooting and editing for Aksh Yadav's <em>Know Your Ride</em> automotive gear and maintenance series.
+            </p>
+          </article>
+
+          <article class="project">
+            <h3>Motorcycle &amp; POV Reels</h3>
+            <p>
+              Riding POV reels edited for Shantanu Gonaka (@thatredride), focusing on speed rhythm and color grading.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="block">
+          <h2>Skills</h2>
+          <div class="software-pill">
+            <span class="ae-badge">Ae</span>
+            <div>
+              <strong>Adobe After Effects</strong><br />
+              <small style="color: var(--muted);">2 years personal editing experience: velocity curves, keyframes, spec graphics, and short-form storytelling.</small>
+            </div>
+          </div>
+          <div class="software-pill">
+            <span class="ae-badge">REC</span>
+            <div>
+              <strong>Video Shooting &amp; Framing</strong><br />
+              <small style="color: var(--muted);">On-set creator recording, product lighting, bike/POV framing, and multi-format capture.</small>
+            </div>
+          </div>
+          <div class="software-pill">
+            <span class="ae-badge">9:16</span>
+            <div>
+              <strong>Short-Form &amp; Multi-Format Pacing</strong><br />
+              <small style="color: var(--muted);">Core focus on 9:16 Reels &amp; Shorts, plus 16:9 YouTube and 4:5 social deliverables.</small>
+            </div>
+          </div>
+          <div class="software-pill">
+            <span class="ae-badge">FX</span>
+            <div>
+              <strong>Anime &amp; Beat-Sync Edits (@sakemuraa)</strong><br />
+              <small style="color: var(--muted);">Audio-reactive transitions, time remapping, and rhythm edits on @sakemuraa.</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="block">
+          <h2>Editing Focus</h2>
+          <div class="chips">
+            <span class="chip solid">9:16 Short-form</span>
+            <span class="chip">Video Shooting</span>
+            <span class="chip">16:9 Multi-Format</span>
+            <span class="chip solid">Product Content</span>
+            <span class="chip">Motorcycle POV</span>
+            <span class="chip solid">After Effects</span>
+            <span class="chip">Anime Edits</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
